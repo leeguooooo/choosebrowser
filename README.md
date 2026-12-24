@@ -7,6 +7,8 @@ every `http`/`https` link you click — in Mail, Slack, Notes, anywhere — open
 compact chooser listing the browsers installed on your Mac. Pick one with a
 click or <kbd>⌘1</kbd>–<kbd>⌘9</kbd>, and the link opens there.
 
+**Requires macOS 26.0 or newer.** After [setup](#setup-and-verification), click a link in Notes. The chooser should appear before the page opens. Press <kbd>⌘1</kbd> to open the link in the first browser on the list.
+
 ## Download
 
 **[Download ChooseBrowser](https://choosebrowser.leeguoo.com/download)** — a
@@ -21,8 +23,6 @@ a one-time purchase, no subscription, and one key activates up to 3 Macs. Enter
 it under **Settings → License**.
 
 Also on the [Mac App Store](https://apps.apple.com/app/choosebrowser/id6808098194).
-
-Requires macOS 26.0 or newer.
 
 **Windows:** a free [Windows preview](https://github.com/leeguooooo/choosebrowser/releases/tag/win-v0.1.0) is available for Windows 10/11 (Simplified Chinese UI, unsigned). Unzip, run `install.cmd`, then pick ChooseBrowser for HTTP and HTTPS under Settings → Apps → Default apps.
 
